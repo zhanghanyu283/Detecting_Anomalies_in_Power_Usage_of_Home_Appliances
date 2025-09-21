@@ -1,0 +1,64 @@
+{
+  "data": {
+    "input_file": "data/sample_data.csv",
+    "output_file": "reports/analysis_report.html",
+    "date_format": "%Y-%m-%d %H:%M:%S",
+    "timestamp_column": "timestamp",
+    "power_column": "power",
+    "appliance_column": "appliance"
+  },
+  "appliance": {
+    "type": "all",
+    "models": {
+      "refrigerator": {
+        "normal_range": [100, 200],
+        "anomaly_threshold": 250,
+        "expected_daily_consumption": 1.5
+      },
+      "air_conditioner": {
+        "normal_range": [800, 2500],
+        "anomaly_threshold": 3000,
+        "expected_daily_consumption": 8.0
+      },
+      "washing_machine": {
+        "normal_range": [400, 1200],
+        "anomaly_threshold": 1500,
+        "expected_daily_consumption": 1.2
+      },
+      "television": {
+        "normal_range": [50, 300],
+        "anomaly_threshold": 400,
+        "expected_daily_consumption": 0.8
+      },
+      "light": {
+        "normal_range": [5, 100],
+        "anomaly_threshold": 150,
+        "expected_daily_consumption": 0.5
+      }
+    }
+  },
+  "detection": {
+    "method": "zscore",
+    "window_size": 24,
+    "z_threshold": 3.0,
+    "iqr_factor": 1.5,
+    "min_anomaly_duration": 2,
+    "smooth_factor": 0.2
+  },
+  "report": {
+    "format": "html",
+    "output_file": "reports/analysis_report.html",
+    "include_plots": true,
+    "generate_summary": true,
+    "send_email": false,
+    "email_config": {
+      "recipient": "user@example.com",
+      "subject": "家用电器耗能异常检测报告"
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "appliance_monitor.log",
+    "format": "%(asctime)s - %(levelname)s - %(message)s"
+  }
+}

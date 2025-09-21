@@ -1,0 +1,650 @@
+2025-09-12 21:37:13,690 - DEBUG - 调试模式已启用
+2025-09-12 21:37:13,714 - INFO - 已加载配置文件: config.json
+2025-09-12 21:37:13,715 - INFO - 正在加载数据文件: data/sample_data.csv
+2025-09-12 21:37:13,715 - ERROR - 输入文件不存在: data/sample_data.csv
+2025-09-12 21:37:13,715 - WARNING - 创建示例数据用于测试
+2025-09-12 21:37:13,719 - ERROR - 加载数据时出错: [WinError 183] 当文件已存在时，无法创建该文件。: 'data'
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 47, in load_data
+    return self._create_sample_data()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 244, in _create_sample_data
+    os.makedirs('data', exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 228, in makedirs
+FileExistsError: [WinError 183] 当文件已存在时，无法创建该文件。: 'data'
+2025-09-12 21:37:13,721 - WARNING - 创建示例数据用于测试
+2025-09-12 21:37:13,722 - ERROR - 程序运行出错: [WinError 183] 当文件已存在时，无法创建该文件。: 'data'
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 47, in load_data
+    return self._create_sample_data()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 244, in _create_sample_data
+    os.makedirs('data', exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 228, in makedirs
+FileExistsError: [WinError 183] 当文件已存在时，无法创建该文件。: 'data'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\main.py", line 77, in main
+    data = data_loader.load_data()
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 75, in load_data
+    return self._create_sample_data()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 244, in _create_sample_data
+    os.makedirs('data', exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 228, in makedirs
+FileExistsError: [WinError 183] 当文件已存在时，无法创建该文件。: 'data'
+2025-09-12 21:38:37,612 - DEBUG - 调试模式已启用
+2025-09-12 21:38:37,612 - INFO - 已加载配置文件: config.json
+2025-09-12 21:38:37,612 - INFO - 正在加载数据文件: data/sample_data.csv
+2025-09-12 21:38:37,612 - ERROR - 输入文件不存在: data/sample_data.csv
+2025-09-12 21:38:37,612 - WARNING - 创建示例数据用于测试
+2025-09-12 21:38:37,619 - ERROR - 加载数据时出错: Cannot save file into a non-existent directory: 'data'
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 47, in load_data
+    return self._create_sample_data()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 247, in _create_sample_data
+    sample_data.to_csv(sample_data_path, index=False, encoding='utf-8')
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 3967, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        path_or_buf,
+        ^^^^^^^^^^^^
+    ...<14 lines>...
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\formats\format.py", line 1014, in to_csv
+    csv_formatter.save()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+         ~~~~~~~~~~^
+        self.filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        storage_options=self.storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handles:
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: 'data'
+2025-09-12 21:38:37,628 - WARNING - 创建示例数据用于测试
+2025-09-12 21:38:37,632 - ERROR - 程序运行出错: Cannot save file into a non-existent directory: 'data'
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 47, in load_data
+    return self._create_sample_data()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 247, in _create_sample_data
+    sample_data.to_csv(sample_data_path, index=False, encoding='utf-8')
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 3967, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        path_or_buf,
+        ^^^^^^^^^^^^
+    ...<14 lines>...
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\formats\format.py", line 1014, in to_csv
+    csv_formatter.save()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+         ~~~~~~~~~~^
+        self.filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        storage_options=self.storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handles:
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: 'data'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\main.py", line 77, in main
+    data = data_loader.load_data()
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 75, in load_data
+    return self._create_sample_data()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 247, in _create_sample_data
+    sample_data.to_csv(sample_data_path, index=False, encoding='utf-8')
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 3967, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        path_or_buf,
+        ^^^^^^^^^^^^
+    ...<14 lines>...
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\formats\format.py", line 1014, in to_csv
+    csv_formatter.save()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+         ~~~~~~~~~~^
+        self.filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        storage_options=self.storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handles:
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: 'data'
+2025-09-12 21:39:28,637 - DEBUG - 调试模式已启用
+2025-09-12 21:39:28,638 - INFO - 已加载配置文件: config.json
+2025-09-12 21:39:28,638 - INFO - 正在加载数据文件: data/sample_data.csv
+2025-09-12 21:39:28,638 - ERROR - 输入文件不存在: data/sample_data.csv
+2025-09-12 21:39:28,639 - WARNING - 创建示例数据用于测试
+2025-09-12 21:39:28,648 - ERROR - 加载数据时出错: Cannot save file into a non-existent directory: 'C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\data'
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 47, in load_data
+    return self._create_sample_data()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 255, in _create_sample_data
+    sample_data.to_csv(sample_data_path, index=False, encoding='utf-8')
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 3967, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        path_or_buf,
+        ^^^^^^^^^^^^
+    ...<14 lines>...
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\formats\format.py", line 1014, in to_csv
+    csv_formatter.save()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+         ~~~~~~~~~~^
+        self.filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        storage_options=self.storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handles:
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: 'C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\data'
+2025-09-12 21:39:28,656 - WARNING - 创建示例数据用于测试
+2025-09-12 21:39:28,660 - ERROR - 程序运行出错: Cannot save file into a non-existent directory: 'C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\data'
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 47, in load_data
+    return self._create_sample_data()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 255, in _create_sample_data
+    sample_data.to_csv(sample_data_path, index=False, encoding='utf-8')
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 3967, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        path_or_buf,
+        ^^^^^^^^^^^^
+    ...<14 lines>...
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\formats\format.py", line 1014, in to_csv
+    csv_formatter.save()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+         ~~~~~~~~~~^
+        self.filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        storage_options=self.storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handles:
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: 'C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\data'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\main.py", line 77, in main
+    data = data_loader.load_data()
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 75, in load_data
+    return self._create_sample_data()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\data_loader.py", line 255, in _create_sample_data
+    sample_data.to_csv(sample_data_path, index=False, encoding='utf-8')
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 3967, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        path_or_buf,
+        ^^^^^^^^^^^^
+    ...<14 lines>...
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\formats\format.py", line 1014, in to_csv
+    csv_formatter.save()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+         ~~~~~~~~~~^
+        self.filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        storage_options=self.storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handles:
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: 'C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\data'
+2025-09-12 21:40:16,480 - DEBUG - 调试模式已启用
+2025-09-12 21:40:16,480 - INFO - 已加载配置文件: config.json
+2025-09-12 21:40:16,481 - INFO - 正在加载数据文件: data/sample_data.csv
+2025-09-12 21:40:16,481 - INFO - 正在加载CSV文件: data/sample_data.csv
+2025-09-12 21:40:16,485 - INFO - 正在预处理数据...
+2025-09-12 21:40:16,491 - INFO - 数据预处理完成，保留 1085 条有效记录
+2025-09-12 21:40:16,491 - INFO - 成功加载 1085 条数据记录
+2025-09-12 21:40:16,491 - INFO - 开始检测耗能异常...
+2025-09-12 21:40:16,491 - INFO - 使用Z-Score方法检测异常，阈值: 3.0
+2025-09-12 21:40:16,493 - ERROR - 程序运行出错: cannot reindex on an axis with duplicate labels
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\main.py", line 90, in main
+    results = detector.detect_anomalies(data)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\anomaly_detector.py", line 84, in detect_anomalies
+    results = self._detect_with_zscore(results)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\anomaly_detector.py", line 129, in _detect_with_zscore
+    data.loc[data['anomaly'], 'anomaly_score'] = np.abs(data['z_score'])
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 911, in __setitem__
+    iloc._setitem_with_indexer(indexer, value, self.name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 1937, in _setitem_with_indexer
+    indexer, value = self._maybe_mask_setitem_value(indexer, value)
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 805, in _maybe_mask_setitem_value
+    value = self.obj.iloc._align_series(indexer, value)
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 2427, in _align_series
+    return ser.reindex(new_ix)._values
+           ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\series.py", line 5153, in reindex
+    return super().reindex(
+           ~~~~~~~~~~~~~~~^
+        index=index,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        tolerance=tolerance,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 5610, in reindex
+    return self._reindex_axes(
+           ~~~~~~~~~~~~~~~~~~^
+        axes, level, limit, tolerance, method, fill_value, copy
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).__finalize__(self, method="reindex")
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 5633, in _reindex_axes
+    new_index, indexer = ax.reindex(
+                         ~~~~~~~~~~^
+        labels, level=level, limit=limit, tolerance=tolerance, method=method
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexes\base.py", line 4429, in reindex
+    raise ValueError("cannot reindex on an axis with duplicate labels")
+ValueError: cannot reindex on an axis with duplicate labels
+2025-09-12 21:41:48,200 - DEBUG - 调试模式已启用
+2025-09-12 21:41:48,201 - INFO - 已加载配置文件: config.json
+2025-09-12 21:41:48,201 - INFO - 正在加载数据文件: data/sample_data.csv
+2025-09-12 21:41:48,201 - INFO - 正在加载CSV文件: data/sample_data.csv
+2025-09-12 21:41:48,206 - INFO - 正在预处理数据...
+2025-09-12 21:41:48,214 - INFO - 数据预处理完成，保留 1085 条有效记录
+2025-09-12 21:41:48,214 - INFO - 成功加载 1085 条数据记录
+2025-09-12 21:41:48,214 - INFO - 开始检测耗能异常...
+2025-09-12 21:41:48,216 - INFO - 使用Z-Score方法检测异常，阈值: 3.0
+2025-09-12 21:41:48,219 - ERROR - 程序运行出错: cannot reindex on an axis with duplicate labels
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\main.py", line 90, in main
+    results = detector.detect_anomalies(data)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\anomaly_detector.py", line 84, in detect_anomalies
+    results = self._detect_with_zscore(results)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\anomaly_detector.py", line 129, in _detect_with_zscore
+    data.loc[data['anomaly'], 'anomaly_score'] = np.abs(data['z_score'])
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 911, in __setitem__
+    iloc._setitem_with_indexer(indexer, value, self.name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 1937, in _setitem_with_indexer
+    indexer, value = self._maybe_mask_setitem_value(indexer, value)
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 805, in _maybe_mask_setitem_value
+    value = self.obj.iloc._align_series(indexer, value)
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 2427, in _align_series
+    return ser.reindex(new_ix)._values
+           ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\series.py", line 5153, in reindex
+    return super().reindex(
+           ~~~~~~~~~~~~~~~^
+        index=index,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        tolerance=tolerance,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 5610, in reindex
+    return self._reindex_axes(
+           ~~~~~~~~~~~~~~~~~~^
+        axes, level, limit, tolerance, method, fill_value, copy
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).__finalize__(self, method="reindex")
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 5633, in _reindex_axes
+    new_index, indexer = ax.reindex(
+                         ~~~~~~~~~~^
+        labels, level=level, limit=limit, tolerance=tolerance, method=method
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexes\base.py", line 4429, in reindex
+    raise ValueError("cannot reindex on an axis with duplicate labels")
+ValueError: cannot reindex on an axis with duplicate labels
+2025-09-12 21:43:41,210 - DEBUG - 调试模式已启用
+2025-09-12 21:43:41,211 - INFO - 已加载配置文件: config.json
+2025-09-12 21:43:41,211 - INFO - 正在加载数据文件: data/sample_data.csv
+2025-09-12 21:43:41,211 - INFO - 正在加载CSV文件: data/sample_data.csv
+2025-09-12 21:43:41,216 - INFO - 正在预处理数据...
+2025-09-12 21:43:41,224 - INFO - 数据预处理完成，保留 1085 条有效记录
+2025-09-12 21:43:41,224 - INFO - 成功加载 1085 条数据记录
+2025-09-12 21:43:41,224 - INFO - 开始检测耗能异常...
+2025-09-12 21:43:41,225 - INFO - 使用Z-Score方法检测异常，阈值: 3.0
+2025-09-12 21:43:41,231 - ERROR - 程序运行出错: cannot reindex on an axis with duplicate labels
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\main.py", line 90, in main
+    results = detector.detect_anomalies(data)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\anomaly_detector.py", line 84, in detect_anomalies
+    results = self._detect_with_zscore(results)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\anomaly_detector.py", line 129, in _detect_with_zscore
+    data.loc[data['anomaly'], 'anomaly_score'] = np.abs(data['z_score'])
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 911, in __setitem__
+    iloc._setitem_with_indexer(indexer, value, self.name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 1937, in _setitem_with_indexer
+    indexer, value = self._maybe_mask_setitem_value(indexer, value)
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 805, in _maybe_mask_setitem_value
+    value = self.obj.iloc._align_series(indexer, value)
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 2427, in _align_series
+    return ser.reindex(new_ix)._values
+           ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\series.py", line 5153, in reindex
+    return super().reindex(
+           ~~~~~~~~~~~~~~~^
+        index=index,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        tolerance=tolerance,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 5610, in reindex
+    return self._reindex_axes(
+           ~~~~~~~~~~~~~~~~~~^
+        axes, level, limit, tolerance, method, fill_value, copy
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).__finalize__(self, method="reindex")
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 5633, in _reindex_axes
+    new_index, indexer = ax.reindex(
+                         ~~~~~~~~~~^
+        labels, level=level, limit=limit, tolerance=tolerance, method=method
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexes\base.py", line 4429, in reindex
+    raise ValueError("cannot reindex on an axis with duplicate labels")
+ValueError: cannot reindex on an axis with duplicate labels
+2025-09-12 21:51:56,667 - DEBUG - 调试模式已启用
+2025-09-12 21:51:56,667 - INFO - 已加载配置文件: config.json
+2025-09-12 21:51:56,667 - INFO - 正在加载数据文件: data/sample_data.csv
+2025-09-12 21:51:56,668 - INFO - 正在加载CSV文件: data/sample_data.csv
+2025-09-12 21:51:56,671 - INFO - 正在预处理数据...
+2025-09-12 21:51:56,677 - INFO - 数据预处理完成，保留 1085 条有效记录
+2025-09-12 21:51:56,677 - INFO - 成功加载 1085 条数据记录
+2025-09-12 21:51:56,677 - INFO - 开始检测耗能异常...
+2025-09-12 21:51:56,678 - INFO - 使用Z-Score方法检测异常，阈值: 3.0
+2025-09-12 21:51:56,681 - ERROR - 程序运行出错: cannot reindex on an axis with duplicate labels
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\main.py", line 90, in main
+    results = detector.detect_anomalies(data)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\anomaly_detector.py", line 84, in detect_anomalies
+    results = self._detect_with_zscore(results)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\anomaly_detector.py", line 129, in _detect_with_zscore
+    data.loc[data['anomaly'], 'anomaly_score'] = np.abs(data['z_score'])
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 911, in __setitem__
+    iloc._setitem_with_indexer(indexer, value, self.name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 1937, in _setitem_with_indexer
+    indexer, value = self._maybe_mask_setitem_value(indexer, value)
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 805, in _maybe_mask_setitem_value
+    value = self.obj.iloc._align_series(indexer, value)
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 2427, in _align_series
+    return ser.reindex(new_ix)._values
+           ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\series.py", line 5153, in reindex
+    return super().reindex(
+           ~~~~~~~~~~~~~~~^
+        index=index,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        tolerance=tolerance,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 5610, in reindex
+    return self._reindex_axes(
+           ~~~~~~~~~~~~~~~~~~^
+        axes, level, limit, tolerance, method, fill_value, copy
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).__finalize__(self, method="reindex")
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 5633, in _reindex_axes
+    new_index, indexer = ax.reindex(
+                         ~~~~~~~~~~^
+        labels, level=level, limit=limit, tolerance=tolerance, method=method
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexes\base.py", line 4429, in reindex
+    raise ValueError("cannot reindex on an axis with duplicate labels")
+ValueError: cannot reindex on an axis with duplicate labels
+2025-09-12 21:53:02,838 - DEBUG - 调试模式已启用
+2025-09-12 21:53:02,839 - INFO - 已加载配置文件: config.json
+2025-09-12 21:53:02,839 - INFO - 正在加载数据文件: data/sample_data.csv
+2025-09-12 21:53:02,840 - INFO - 正在加载CSV文件: data/sample_data.csv
+2025-09-12 21:53:02,844 - INFO - 正在预处理数据...
+2025-09-12 21:53:02,850 - INFO - 数据预处理完成，保留 1085 条有效记录
+2025-09-12 21:53:02,850 - INFO - 成功加载 1085 条数据记录
+2025-09-12 21:53:02,850 - INFO - 开始检测耗能异常...
+2025-09-12 21:53:02,851 - INFO - 使用Z-Score方法检测异常，阈值: 3.0
+2025-09-12 21:53:02,855 - ERROR - 程序运行出错: cannot reindex on an axis with duplicate labels
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\main.py", line 90, in main
+    results = detector.detect_anomalies(data)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\anomaly_detector.py", line 84, in detect_anomalies
+    results = self._detect_with_zscore(results)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\anomaly_detector.py", line 129, in _detect_with_zscore
+    data.loc[data['anomaly'], 'anomaly_score'] = np.abs(data['z_score'])
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 911, in __setitem__
+    iloc._setitem_with_indexer(indexer, value, self.name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 1937, in _setitem_with_indexer
+    indexer, value = self._maybe_mask_setitem_value(indexer, value)
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 805, in _maybe_mask_setitem_value
+    value = self.obj.iloc._align_series(indexer, value)
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexing.py", line 2427, in _align_series
+    return ser.reindex(new_ix)._values
+           ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\series.py", line 5153, in reindex
+    return super().reindex(
+           ~~~~~~~~~~~~~~~^
+        index=index,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        tolerance=tolerance,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 5610, in reindex
+    return self._reindex_axes(
+           ~~~~~~~~~~~~~~~~~~^
+        axes, level, limit, tolerance, method, fill_value, copy
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).__finalize__(self, method="reindex")
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\generic.py", line 5633, in _reindex_axes
+    new_index, indexer = ax.reindex(
+                         ~~~~~~~~~~^
+        labels, level=level, limit=limit, tolerance=tolerance, method=method
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\core\indexes\base.py", line 4429, in reindex
+    raise ValueError("cannot reindex on an axis with duplicate labels")
+ValueError: cannot reindex on an axis with duplicate labels
+2025-09-12 21:55:52,731 - DEBUG - 调试模式已启用
+2025-09-12 21:55:52,732 - INFO - 已加载配置文件: config.json
+2025-09-12 21:55:52,732 - INFO - 正在加载数据文件: data/sample_data.csv
+2025-09-12 21:55:52,732 - INFO - 正在加载CSV文件: data/sample_data.csv
+2025-09-12 21:55:52,737 - INFO - 正在预处理数据...
+2025-09-12 21:55:52,744 - INFO - 数据预处理完成，保留 1085 条有效记录
+2025-09-12 21:55:52,744 - INFO - 成功加载 1085 条数据记录
+2025-09-12 21:55:52,744 - INFO - 开始检测耗能异常...
+2025-09-12 21:55:52,745 - WARNING - 发现 868 个重复索引，这可能导致reindex错误
+2025-09-12 21:55:52,745 - INFO - 已重置索引以移除重复值
+2025-09-12 21:55:52,746 - INFO - 使用Z-Score方法检测异常，阈值: 3.0
+2025-09-12 21:55:52,750 - INFO - 过滤持续时间小于 2 的异常
+2025-09-12 21:55:52,752 - INFO - 异常检测完成，共发现 0 个异常点
+2025-09-12 21:55:52,753 - INFO - 正在生成报告: reports/analysis_report.html
+2025-09-12 21:55:52,753 - INFO - 正在生成HTML格式报告...
+2025-09-12 21:55:54,085 - ERROR - 程序运行出错: 'RangeIndex' object has no attribute 'hour'
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\main.py", line 97, in main
+    report_path = report_gen.generate_report(data, results)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\report_generator.py", line 68, in generate_report
+    report_path = self._generate_html_report(data, results)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\report_generator.py", line 106, in _generate_html_report
+    plots.append(self._generate_anomaly_distribution_plot(results, plots_dir))
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\report_generator.py", line 360, in _generate_anomaly_distribution_plot
+    results_copy['hour'] = results_copy.index.hour
+                           ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'RangeIndex' object has no attribute 'hour'
+2025-09-12 21:57:38,121 - DEBUG - 调试模式已启用
+2025-09-12 21:57:38,121 - INFO - 已加载配置文件: config.json
+2025-09-12 21:57:38,121 - INFO - 正在加载数据文件: data/sample_data.csv
+2025-09-12 21:57:38,121 - INFO - 正在加载CSV文件: data/sample_data.csv
+2025-09-12 21:57:38,124 - INFO - 正在预处理数据...
+2025-09-12 21:57:38,129 - INFO - 数据预处理完成，保留 1085 条有效记录
+2025-09-12 21:57:38,129 - INFO - 成功加载 1085 条数据记录
+2025-09-12 21:57:38,129 - INFO - 开始检测耗能异常...
+2025-09-12 21:57:38,129 - WARNING - 发现 868 个重复索引，这可能导致reindex错误
+2025-09-12 21:57:38,129 - INFO - 已重置索引以移除重复值
+2025-09-12 21:57:38,130 - INFO - 使用Z-Score方法检测异常，阈值: 3.0
+2025-09-12 21:57:38,133 - INFO - 过滤持续时间小于 2 的异常
+2025-09-12 21:57:38,135 - INFO - 异常检测完成，共发现 0 个异常点
+2025-09-12 21:57:38,136 - INFO - 正在生成报告: reports/analysis_report.html
+2025-09-12 21:57:38,136 - INFO - 正在生成HTML格式报告...
+2025-09-12 21:57:39,445 - WARNING - 无法获取时间信息，使用随机小时分布
+2025-09-12 21:57:40,031 - ERROR - 程序运行出错: 'int' object has no attribute 'strftime'
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\main.py", line 97, in main
+    report_path = report_gen.generate_report(data, results)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\report_generator.py", line 68, in generate_report
+    report_path = self._generate_html_report(data, results)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\report_generator.py", line 111, in _generate_html_report
+    summary = self._generate_summary(results)
+  File "C:\Users\Lenovo\Desktop\家用电器检测异常\小工具_AI版\modules\report_generator.py", line 237, in _generate_summary
+    'start': results.index[0].strftime('%Y-%m-%d %H:%M:%S'),
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'strftime'
+2025-09-12 21:58:41,542 - DEBUG - 调试模式已启用
+2025-09-12 21:58:41,543 - INFO - 已加载配置文件: config.json
+2025-09-12 21:58:41,543 - INFO - 正在加载数据文件: data/sample_data.csv
+2025-09-12 21:58:41,543 - INFO - 正在加载CSV文件: data/sample_data.csv
+2025-09-12 21:58:41,545 - INFO - 正在预处理数据...
+2025-09-12 21:58:41,549 - INFO - 数据预处理完成，保留 1085 条有效记录
+2025-09-12 21:58:41,549 - INFO - 成功加载 1085 条数据记录
+2025-09-12 21:58:41,549 - INFO - 开始检测耗能异常...
+2025-09-12 21:58:41,549 - WARNING - 发现 868 个重复索引，这可能导致reindex错误
+2025-09-12 21:58:41,550 - INFO - 已重置索引以移除重复值
+2025-09-12 21:58:41,550 - INFO - 使用Z-Score方法检测异常，阈值: 3.0
+2025-09-12 21:58:41,553 - INFO - 过滤持续时间小于 2 的异常
+2025-09-12 21:58:41,555 - INFO - 异常检测完成，共发现 0 个异常点
+2025-09-12 21:58:41,555 - INFO - 正在生成报告: reports/analysis_report.html
+2025-09-12 21:58:41,555 - INFO - 正在生成HTML格式报告...
+2025-09-12 21:58:42,800 - WARNING - 无法获取时间信息，使用随机小时分布
+2025-09-12 21:58:43,303 - WARNING - 无法获取时间范围信息，使用当前时间
+2025-09-12 21:58:43,304 - INFO - 报告已生成: reports/analysis_report.html
+2025-09-12 21:58:43,304 - INFO - 报告已生成: reports/analysis_report.html
+2025-09-12 21:58:43,304 - INFO - 家用电器耗能异常检测完成
